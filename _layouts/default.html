@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  <head>
+    {% assign page_title = page.title | default: site.title %}
+    {% assign meta_description = page.description | default: site.description %}
+    {% assign canonical_url = page.url | absolute_url %}
+    {% assign social_image = page.image | default: site.social_image | default: 'https://placehold.co/1200x630/png?text=Vinicius+Taglieri' %}
+    {% assign robots_value = page.robots | default: 'index,follow' %}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page_title == site.title %}{{ site.title }}{% else %}{{ page_title }} | {{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ meta_description }}">
+    <meta name="author" content="{{ site.author.name }}">
+    <meta name="robots" content="{{ robots_value }}">
+    <meta name="theme-color" content="#090d16">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    <meta property="og:locale" content="{{ site.locale | default: 'en_US' }}">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ page_title }}">
+    <meta property="og:description" content="{{ meta_description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ canonical_url }}">
+    <meta property="og:image" content="{{ social_image }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ page_title }}">
+    <meta name="twitter:description" content="{{ meta_description }}">
+    <meta name="twitter:image" content="{{ social_image }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+    <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": {{ site.title | jsonify }},
+            "url": {{ site.url | jsonify }},
+            "description": {{ site.description | jsonify }}
+          },
+          {
+            "@type": "Person",
+            "name": {{ site.author.name | jsonify }},
+            "jobTitle": {{ site.author.role | jsonify }},
+            "url": {{ site.url | jsonify }},
+            "email": {{ site.author.email | prepend: 'mailto:' | jsonify }},
+            "sameAs": [
+              {{ 'https://github.com/' | append: site.social.github | jsonify }},
+              {{ 'https://www.linkedin.com/in/' | append: site.social.linkedin | jsonify }}
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    {% include header.html %}
+    {{ content }}
+    {% include footer.html %}
+  </body>
+</html>

@@ -1,0 +1,44 @@
+- id: infra-pulse
+  title: Infra Pulse
+  subtitle: Service health and deployment confidence for Linux-first teams.
+  image: https://placehold.co/1600x900/png?text=Infra+Pulse
+  summary: Infra Pulse centralizes runtime service visibility and makes deployment risk easier to reason about for Linux-first operations teams.
+  highlights:
+    - Unified status overview for critical services.
+    - Deployment timeline with contextual annotations.
+    - Lightweight architecture suitable for static documentation companions.
+  stack:
+    - Linux
+    - Bash
+    - Web UI
+  repository_url: https://github.com/ViniciusTaglieri/infra-pulse
+
+- id: atlas-docs
+  title: Atlas Docs
+  subtitle: Structured documentation with fast navigation and long-term clarity.
+  image: https://placehold.co/1600x900/png?text=Atlas+Docs
+  summary: Atlas Docs focuses on information architecture and sustainable content growth for engineering documentation portals.
+  highlights:
+    - Section-first architecture for discoverability.
+    - Readability-focused visual system.
+    - Workflow optimized for incremental content updates.
+  stack:
+    - Jekyll
+    - Markdown
+    - CSS
+  repository_url: https://github.com/ViniciusTaglieri/atlas-docs
+
+- id: flow-containers
+  title: Flow Containers
+  subtitle: Reproducible development environments with practical automation.
+  image: https://placehold.co/1600x900/png?text=Flow+Containers
+  summary: Flow Containers standardizes local setup and smooths collaboration between development and delivery workflows.
+  highlights:
+    - Repeatable local environments.
+    - Clean handoff path to CI pipelines.
+    - Developer-focused command ergonomics.
+  stack:
+    - Docker
+    - GitHub Actions
+    - Shell
+  repository_url: https://github.com/ViniciusTaglieri/flow-containers

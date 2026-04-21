@@ -1,0 +1,269 @@
+---
+layout: default
+title: Portfolio
+description: Portfolio of Vinicius Taglieri, a web developer focused on Linux workflows, maintainable interfaces, and reliable delivery practices.
+image: https://placehold.co/1200x630/png?text=Vinicius+Taglieri
+---
+
+{% assign profile = site.data.site %} {% assign contact = site.data.contact %}
+
+<div class="hero-background" aria-hidden="true">
+  <div class="hero-gradient-art"></div>
+</div>
+<main class="page-shell">
+  <section id="hero" class="hero-section reveal" data-reveal>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="eyebrow">{{ profile.name }}</p>
+        <h1>{{ profile.headline }}</h1>
+        <p class="hero-intro">{{ profile.hero_intro }}</p>
+
+        <div class="hero-actions glass-strip box-shadow-none">
+          <a class="button button-primary" href="#contact">Contact</a>
+          <a
+            class="button button-secondary"
+            href="{{ contact.github.url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            >{{ contact.github.label }}</a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="content-section reveal" data-reveal>
+    <div class="about-layout">
+      <div>
+        <p class="section-kicker">Profile</p>
+        <h2>{{ profile.about_title }}</h2>
+        <p>{{ profile.about_body }}</p>
+      </div>
+      <aside class="about-note glass-panel">
+        <p class="about-note-kicker">Working principle</p>
+        <p>{{ profile.about_note }}</p>
+      </aside>
+    </div>
+  </section>
+
+  <section
+    id="technologies"
+    class="content-section section-grid reveal"
+    data-reveal
+  >
+    <div class="section-heading">
+      <p class="section-kicker">Technologies</p>
+      <h2>Core domains that shape how I engineer.</h2>
+    </div>
+    <div class="group-grid">
+      {% for group in site.data.technologies %}
+      <article class="glass-panel list-panel">
+        <header class="card-head">
+          <span class="icon-wrap"
+            ><i data-lucide="{{ group.icon }}" aria-hidden="true"></i
+          ></span>
+          <h3>{{ group.name }}</h3>
+        </header>
+        <ul>
+          {% for item in group.items %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="tools" class="content-section section-grid reveal" data-reveal>
+    <div class="section-heading">
+      <p class="section-kicker">Tools</p>
+      <h2>Operational workflow from local setup to delivery.</h2>
+    </div>
+    <div class="workflow-grid">
+      {% for group in site.data.tools %}
+      <article class="glass-panel workflow-step">
+        <header class="workflow-head">
+          <span class="workflow-index">0{{ forloop.index }}</span>
+          <span class="icon-wrap"
+            ><i data-lucide="{{ group.icon }}" aria-hidden="true"></i
+          ></span>
+          <h3>{{ group.name }}</h3>
+        </header>
+        <ul class="workflow-list">
+          {% for item in group.items %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section
+    id="projects"
+    class="content-section section-grid reveal"
+    data-reveal
+  >
+    <div class="section-heading">
+      <p class="section-kicker">Projects</p>
+      <h2>Temporary examples now, ready for real repositories next.</h2>
+    </div>
+    <div class="project-grid">
+      {% for project in site.data.projects %}
+      <article class="glass-panel project-card">
+        <figure class="project-media">
+          <img
+            src="{{ project.image | relative_url }}"
+            alt="{{ project.title }} preview"
+          />
+        </figure>
+        <h3>{{ project.title }}</h3>
+        <p>{{ project.description }}</p>
+        <ul class="tag-list">
+          {% for item in project.stack %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+        <div class="project-actions">
+          <a
+            class="button button-primary"
+            href="{{ '/project-details.html' | relative_url }}?project={{ project.id }}"
+          >
+            {{ project.read_more_label }}
+            <i
+              data-lucide="square-arrow-out-up-right"
+              aria-hidden="true"
+              width="20"
+            ></i>
+          </a>
+          <a
+            class="button button-ghost"
+            href="{{ project.repository_url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ project.repository_label }}
+            <i
+              data-lucide="square-arrow-out-up-right"
+              aria-hidden="true"
+              width="20"
+            ></i>
+          </a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section
+    id="contact"
+    class="content-section contact-section reveal"
+    data-reveal
+  >
+    <div class="contact-layout">
+      <div class="contact-links">
+        <div class="section-heading">
+          <p class="section-kicker">Contact</p>
+          <h2>Let's connect and build useful things.</h2>
+        </div>
+
+        <br />
+
+        <h3>Direct links</h3>
+        <div class="contact-row contact-row-email">
+          <i class="contact-icon" data-lucide="mail" aria-hidden="true"></i>
+          <div class="contact-meta">
+            <span class="contact-label">{{ contact.email.label }}</span>
+            <a href="mailto:{{ contact.email.url }}" class="contact-url"
+              >{{ contact.email.url }}</a
+            >
+          </div>
+          <button
+            type="button"
+            class="copy-email"
+            data-copy-email
+            data-email="{{ contact.email.url }}"
+            data-copied-label="{{ contact.copy.success_label }}"
+            aria-label="{{ contact.copy.default_label }}"
+            title="{{ contact.copy.default_label }}"
+          >
+            <i data-lucide="copy" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <a
+          href="{{ contact.github.url }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-row"
+        >
+          <i class="contact-icon" data-lucide="github" aria-hidden="true"></i>
+          <span class="contact-meta">
+            <span class="contact-label">{{ contact.github.label }}</span>
+            <strong class="contact-url"
+              >{{ contact.github.url | replace: 'https://', '' }}</strong
+            >
+          </span>
+        </a>
+
+        <a
+          href="{{ contact.linkedin.url }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-row"
+        >
+          <i class="contact-icon" data-lucide="linkedin" aria-hidden="true"></i>
+          <span class="contact-meta">
+            <span class="contact-label">{{ contact.linkedin.label }}</span>
+            <strong class="contact-url"
+              >{{ contact.linkedin.url | replace: 'https://', '' }}</strong
+            >
+          </span>
+        </a>
+      </div>
+
+      <div class="contact-left">
+        <aside class="glass-panel contact-brief">
+          <h3>{{ contact.intro_title }}</h3>
+          <p>{{ contact.intro_body }}</p>
+          <form
+            class="contact-form"
+            action="{{ contact.form.action }}"
+            method="{{ contact.form.method }}"
+          >
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              autocomplete="off"
+              required
+            ></textarea>
+
+            <button type="submit" class="button button-primary">
+              {{ contact.form.submit_label }}
+            </button>
+          </form>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>

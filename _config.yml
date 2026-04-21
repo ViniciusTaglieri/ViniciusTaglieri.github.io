@@ -1,0 +1,22 @@
+title: Vinicius Taglieri
+description: Web developer portfolio focused on Linux-first workflows, maintainable web systems, and practical software delivery.
+url: "https://taglieri.me"
+baseurl: ""
+lang: en
+locale: en_US
+markdown: kramdown
+permalink: pretty
+author:
+  name: Vinicius Taglieri
+  role: Web Developer
+  email: vinicius.taglieri@gmail.com
+social:
+  github: ViniciusTaglieri
+  linkedin: vinicius-m-59aa061b4
+social_image: "https://placehold.co/1200x630/png?text=Vinicius+Taglieri"
+exclude:
+  - docs/
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock

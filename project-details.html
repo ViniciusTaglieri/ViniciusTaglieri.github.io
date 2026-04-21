@@ -1,0 +1,35 @@
+---
+layout: default
+title: Project Details
+description: Detailed project highlights, stack, and repository links from the Vinicius Taglieri portfolio.
+image: https://placehold.co/1200x630/png?text=Vinicius+Taglieri
+robots: noindex,follow
+---
+
+<script>
+  window.PROJECT_DETAILS = {{ site.data.project_details | jsonify }};
+</script>
+
+<main class="page-shell details-shell" data-project-details>
+  <a class="button button-ghost" href="{{ '/#projects' | relative_url }}">Back to projects</a>
+
+  <section class="glass-panel details-panel">
+    <h1 data-project-title></h1>
+    <p data-project-subtitle></p>
+    <p data-project-summary></p>
+    <img data-project-image alt="Project preview image">
+
+    <h2>Highlights</h2>
+    <ul data-project-highlights></ul>
+
+    <h2>Stack</h2>
+    <ul data-project-stack></ul>
+
+    <a
+      class="button button-primary"
+      data-project-repository
+      target="_blank"
+      rel="noopener noreferrer"
+    >Repository on GitHub</a>
+  </section>
+</main>

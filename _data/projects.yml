@@ -1,0 +1,35 @@
+- id: infra-pulse
+  title: Infra Pulse
+  description: A concept dashboard for tracking service health, deployment events, and operational confidence in Linux-first environments.
+  image: https://placehold.co/1280x720/png?text=Infra+Pulse
+  stack:
+    - Linux
+    - Bash
+    - Web UI
+  read_more_label: Read more
+  repository_label: GitHub
+  repository_url: https://github.com/ViniciusTaglieri/infra-pulse
+
+- id: atlas-docs
+  title: Atlas Docs
+  description: A static-first documentation portal built for clear structure, fast navigation, and long-term maintainability.
+  image: https://placehold.co/1280x720/png?text=Atlas+Docs
+  stack:
+    - Jekyll
+    - Markdown
+    - CSS
+  read_more_label: Read more
+  repository_label: GitHub
+  repository_url: https://github.com/ViniciusTaglieri/atlas-docs
+
+- id: flow-containers
+  title: Flow Containers
+  description: A starter toolkit for reproducible local environments and cleaner handoff between development and deployment workflows.
+  image: https://placehold.co/1280x720/png?text=Flow+Containers
+  stack:
+    - Docker
+    - GitHub Actions
+    - Shell
+  read_more_label: Read more
+  repository_label: GitHub
+  repository_url: https://github.com/ViniciusTaglieri/flow-containers

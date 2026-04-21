@@ -1,0 +1,21 @@
+email:
+  label: Email
+  url: vinicius.taglieri@gmail.com
+github:
+  label: GitHub
+  url: https://github.com/ViniciusTaglieri
+linkedin:
+  label: LinkedIn
+  url: https://www.linkedin.com/in/vinicius-m-59aa061b4/
+resume:
+  label: Download Resume
+  url: /assets/files/resume.pdf
+form:
+  action: mailto:vinicius.taglieri@gmail.com
+  method: post
+  submit_label: Send Message
+intro_title: Have a project in mind?
+intro_body: I am open to freelance, product, and collaboration opportunities.
+copy:
+  default_label: Copy email
+  success_label: Email copied

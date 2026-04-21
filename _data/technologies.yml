@@ -1,0 +1,27 @@
+- name: Web Engineering
+  icon: globe
+  items:
+    - HTML5 (semantic markup)
+    - CSS3 (Flexbox, Grid, responsive design)
+    - JavaScript (ES6+)
+    - DOM manipulation & browser APIs
+    - Accessibility (WCAG, ARIA)
+    - Performance optimization (Core Web Vitals)
+
+- name: Backend & Data
+  icon: database
+  items:
+    - Node.js (API development)
+    - PostgreSQL / SQLite
+    - Authentication (JWT, sessions)
+    - Data modeling
+
+- name: Software Foundations
+  icon: workflow
+  items:
+    - REST APIs (design & consumption)
+    - Git workflows (GitFlow, trunk-based)
+    - CI/CD mindset (automation, pipelines)
+    - Documentation-first delivery (README, specs)
+    - Debugging & problem-solving
+    - Code quality (linting, formatting)

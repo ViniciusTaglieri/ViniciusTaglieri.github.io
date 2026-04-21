@@ -1,0 +1,26 @@
+- name: Core Workflow
+  icon: wrench
+  items:
+    - Git (branching, rebase, bisect)
+    - GitHub (PRs, code review, project boards)
+    - Terminal (Zsh, tmux, CLI-first workflow)
+    - VS Code (extensions, debugging, workspace config)
+    - SSH & remote development
+
+- name: DevOps And Delivery
+  icon: container
+  items:
+    - Docker (containers, Dockerfiles, compose)
+    - GitHub Actions (CI pipelines, automation)
+    - Static deployments (GitHub Pages, Vercel, Netlify)
+    - Web servers (Nginx basic setup)
+    - Environment management (.env, secrets)
+
+- name: Productivity Stack
+  icon: notebook-pen
+  items:
+    - Markdown (docs, READMEs, technical writing)
+    - Notion / Obsidian (knowledge management)
+    - Issue tracking (GitHub Issues, Kanban)
+    - Task planning (sprints, prioritization)
+    - Debugging tools (DevTools, logs, network tab)

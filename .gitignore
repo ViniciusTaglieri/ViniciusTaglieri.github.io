@@ -1,0 +1,12 @@
+.bundle/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+_site/
+vendor/bundle/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
